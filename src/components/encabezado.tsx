@@ -54,7 +54,7 @@ export function Encabezado({ tema, onCambiarTema }: Props) {
             className="text-base font-semibold tracking-tight text-foreground transition-colors hover:text-primary"
           >
             <span className="text-primary">B</span>autista
-            <span className="font-normal text-muted-foreground">.dev</span>
+            <span className="font-normal text-muted-foreground">.com</span>
           </a>
 
           <div className="hidden items-center gap-6 md:flex">
