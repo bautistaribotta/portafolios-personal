@@ -185,6 +185,20 @@ export const proyectos: Proyecto[] = [
     tecnologias: ["Tienda Nube", "HTML", "CSS"],
   },
   {
+    nombre: "SHG Scaner",
+    dispositivo: "celular",
+    tinte: "oklch(0.82 0.16 85)",
+    imagenVertical: "captura-app-scaner-vertical",
+    descripcion:
+      "App mobile para iOS y Android que complementa el sistema de Southern Honey Group: registra en el campo los tambores de miel escaneando su código de barras y las pesadas de cera, funciona sin conexión y exporta cada carga a CSV para importarla en la web.",
+    imagen: "captura-app-scaner",
+    ancho: 1920,
+    alto: 1080,
+    enlace: "https://github.com/bautistaribotta/southern-honey-group-scaner",
+    codigo: "https://github.com/bautistaribotta/southern-honey-group-scaner",
+    tecnologias: ["React Native", "Expo", "TypeScript", "SQLite"],
+  },
+  {
     nombre: "Portafolio Personal",
     dispositivo: "laptop",
     tinte: "oklch(0.7 0.13 160)",
