@@ -138,8 +138,8 @@ export const proyectos: Proyecto[] = [
     descripcion:
       "App mobile para iOS y Android que funciona como gestograma digital para obstetricia: calcula edad gestacional y fecha probable de parto, y permite llevar un registro de pacientes.",
     imagen: "captura-app-gestoapp",
-    ancho: 1280,
-    alto: 720,
+    ancho: 1920,
+    alto: 1080,
     enlace: "https://apps.apple.com/ar/app/gestoapp-gestograma-digital/id6838320215",
     tienda: "https://apps.apple.com/ar/app/gestoapp-gestograma-digital/id6838320215",
     codigo: "https://github.com/bautistaribotta/gestoapp",
