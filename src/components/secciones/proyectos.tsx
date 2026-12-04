@@ -93,13 +93,21 @@ function TextoProyecto({ p, i }: { p: Proyecto; i: number }) {
           </Badge>
         ))}
       </div>
-      {(p.enVivo || p.codigo) && (
+      {(p.enVivo || p.tienda || p.codigo) && (
         <div className="anim mt-6 flex flex-wrap gap-2">
           {p.enVivo && (
             <Button asChild size="sm" variant="outline">
               <a href={p.enVivo} target="_blank" rel="noopener noreferrer">
                 <IconoEnlaceExterno />
                 Ver en vivo
+              </a>
+            </Button>
+          )}
+          {p.tienda && (
+            <Button asChild size="sm" variant="outline">
+              <a href={p.tienda} target="_blank" rel="noopener noreferrer">
+                <IconoEnlaceExterno />
+                Ver en App Store
               </a>
             </Button>
           )}

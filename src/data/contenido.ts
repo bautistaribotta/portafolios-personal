@@ -6,6 +6,8 @@ export type Proyecto = {
   alto: number
   enlace: string
   enVivo?: string
+  /** Ficha de la app en la App Store */
+  tienda?: string
   codigo?: string
   tecnologias: string[]
   enDesarrollo?: boolean
@@ -138,7 +140,8 @@ export const proyectos: Proyecto[] = [
     imagen: "captura-app-gestoapp",
     ancho: 1280,
     alto: 720,
-    enlace: "https://github.com/bautistaribotta/gestoapp",
+    enlace: "https://apps.apple.com/ar/app/gestoapp-gestograma-digital/id6838320215",
+    tienda: "https://apps.apple.com/ar/app/gestoapp-gestograma-digital/id6838320215",
     codigo: "https://github.com/bautistaribotta/gestoapp",
     tecnologias: ["React Native", "Expo Go", "TypeScript", "SQLite"],
   },
