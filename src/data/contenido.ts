@@ -112,13 +112,13 @@ export const proyectos: Proyecto[] = [
     dispositivo: "laptop",
     tinte: "oklch(0.75 0.17 145)",
     descripcion:
-      "Trabajo freelance: sistema de escritorio para una verdulería, conectado a sus balanzas Systel Cuora Max. Actualiza los precios en todas las balanzas, trae las ventas del día y da a cada usuario acceso solo a lo que le corresponde.",
+      "Trabajo freelance: sistema de escritorio para una verdulería, conectado a sus balanzas Systel Cuora Max. Actualiza los precios en todas las balanzas, trae las ventas del día y da a cada usuario acceso solo a lo que le corresponde. Parte de la lógica del frontend la reciclé de otros proyectos míos.",
     imagen: "captura-la-esquina-productos",
     ancho: 1600,
     alto: 900,
     enlace: "https://github.com/bautistaribotta/verduleria-la-esquina-instaladores",
     descarga: "https://github.com/bautistaribotta/verduleria-la-esquina-instaladores/releases/latest",
-    tecnologias: ["Python", "React", "TypeScript", "SQLite", "Tailwind", "shadcn/ui"],
+    tecnologias: ["Python", "pywebview", "React", "TypeScript", "SQLite", "Tailwind"],
     capturas: [
       { imagen: "captura-la-esquina-productos", titulo: "Productos" },
       { imagen: "captura-la-esquina-secciones", titulo: "Secciones" },
