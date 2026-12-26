@@ -108,6 +108,27 @@ export const proyectos: Proyecto[] = [
     enDesarrollo: true,
   },
   {
+    nombre: "La Esquina",
+    dispositivo: "laptop",
+    tinte: "oklch(0.75 0.17 145)",
+    descripcion:
+      "Trabajo freelance: sistema de escritorio para una verdulería, conectado a sus balanzas Systel Cuora Max. Actualiza los precios en todas las balanzas, trae las ventas del día y da a cada usuario acceso solo a lo que le corresponde.",
+    imagen: "captura-la-esquina-productos",
+    ancho: 1600,
+    alto: 900,
+    enlace: "https://github.com/bautistaribotta/verduleria-la-esquina-instaladores",
+    descarga: "https://github.com/bautistaribotta/verduleria-la-esquina-instaladores/releases/latest",
+    tecnologias: ["Python", "React", "TypeScript", "SQLite", "Tailwind", "shadcn/ui"],
+    capturas: [
+      { imagen: "captura-la-esquina-productos", titulo: "Productos" },
+      { imagen: "captura-la-esquina-secciones", titulo: "Secciones" },
+      { imagen: "captura-la-esquina-ventas", titulo: "Ventas" },
+      { imagen: "captura-la-esquina-venta-detalle", titulo: "Detalle de venta" },
+      { imagen: "captura-la-esquina-balanzas", titulo: "Balanzas" },
+      { imagen: "captura-la-esquina-contrasenas", titulo: "Contraseñas" },
+    ],
+  },
+  {
     nombre: "Frencia Web",
     dispositivo: "laptop",
     tinte: "oklch(0.82 0.18 130)",
