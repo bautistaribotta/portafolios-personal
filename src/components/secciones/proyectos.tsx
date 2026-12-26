@@ -1,7 +1,7 @@
 import { lazy, Suspense, useRef, useState, type CSSProperties, type FocusEvent } from "react"
 
 import { Dispositivo, HUECO, RECORTE } from "@/components/dispositivo"
-import { IconoAmpliar, IconoCodigo, IconoEnlaceExterno, IconoFlechaDiagonal, IconoGithub } from "@/components/iconos"
+import { IconoAmpliar, IconoCodigo, IconoDescargarArchivo, IconoEnlaceExterno, IconoFlechaDiagonal, IconoGithub } from "@/components/iconos"
 import { TituloSeccion } from "@/components/secciones/titulo-seccion"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -60,6 +60,11 @@ function Captura({ p, cargar, prioridad, oculta }: PropsCaptura) {
   )
 }
 
+/** Cuántas pantallas tiene el visor, para que se note que hay más de una */
+function CantidadCapturas({ p }: { p: Proyecto }) {
+  return p.capturas && <span className="text-xs font-medium">{p.capturas.length} capturas</span>
+}
+
 /** Número, nombre, descripción, tecnologías y enlaces. Cada bloque .anim entra por separado. */
 function TextoProyecto({ p, i }: { p: Proyecto; i: number }) {
   return (
@@ -93,7 +98,7 @@ function TextoProyecto({ p, i }: { p: Proyecto; i: number }) {
           </Badge>
         ))}
       </div>
-      {(p.enVivo || p.tienda || p.codigo) && (
+      {(p.enVivo || p.tienda || p.descarga || p.codigo) && (
         <div className="anim mt-6 flex flex-wrap gap-2">
           {p.enVivo && (
             <Button asChild size="sm" variant="outline">
@@ -108,6 +113,14 @@ function TextoProyecto({ p, i }: { p: Proyecto; i: number }) {
               <a href={p.tienda} target="_blank" rel="noopener noreferrer">
                 <IconoEnlaceExterno />
                 Ver en App Store
+              </a>
+            </Button>
+          )}
+          {p.descarga && (
+            <Button asChild size="sm" variant="outline">
+              <a href={p.descarga} target="_blank" rel="noopener noreferrer">
+                <IconoDescargarArchivo />
+                Descargar para Windows
               </a>
             </Button>
           )}
@@ -286,9 +299,10 @@ function ProyectosEscritorio({ onAmpliar }: { onAmpliar: (p: Proyecto) => void }
             onPointerEnter={cargarVisor}
             onFocus={cargarVisor}
             aria-label={`Ampliar captura: ${proyectos[activo].nombre}`}
-            className="absolute right-[7.5%] bottom-[18%] flex size-9 items-center justify-center rounded-md border bg-background/80 text-foreground backdrop-blur-sm transition-colors outline-none hover:bg-background focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            className="absolute right-[7.5%] bottom-[18%] flex h-9 min-w-9 items-center justify-center gap-2 rounded-md px-2.5 border bg-background/80 text-foreground backdrop-blur-sm transition-colors outline-none hover:bg-background focus-visible:ring-[3px] focus-visible:ring-ring/50"
           >
             <IconoAmpliar className="size-4" />
+            <CantidadCapturas p={proyectos[activo]} />
           </button>
         </div>
 
@@ -359,9 +373,10 @@ function ProyectosEscenas({ onAmpliar }: { onAmpliar: (p: Proyecto) => void }) {
               onPointerEnter={cargarVisor}
               onFocus={cargarVisor}
               aria-label={`Ampliar captura: ${p.nombre}`}
-              className="absolute right-[7.5%] bottom-[18%] flex size-8 items-center justify-center rounded-md border bg-background/80 text-foreground backdrop-blur-sm"
+              className="absolute right-[7.5%] bottom-[18%] flex h-8 min-w-8 items-center justify-center gap-1.5 rounded-md px-2 border bg-background/80 text-foreground backdrop-blur-sm"
             >
               <IconoAmpliar className="size-3.5" />
+              <CantidadCapturas p={p} />
             </button>
           </div>
           <div className="proyecto-texto relative">

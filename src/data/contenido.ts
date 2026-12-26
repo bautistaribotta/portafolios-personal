@@ -8,6 +8,8 @@ export type Proyecto = {
   enVivo?: string
   /** Ficha de la app en la App Store */
   tienda?: string
+  /** Página para descargar el instalador */
+  descarga?: string
   codigo?: string
   tecnologias: string[]
   enDesarrollo?: boolean
@@ -17,6 +19,8 @@ export type Proyecto = {
   tinte: string
   /** Captura vertical para el mockup de celular (sin extensión, en /img) */
   imagenVertical?: string
+  /** Pantallas para recorrer en el visor. La primera es la misma que `imagen` */
+  capturas?: { imagen: string; titulo: string }[]
 }
 
 export type GrupoHabilidades = {
